@@ -4,7 +4,7 @@ import { Tag } from "./StatusTag";
 
 const MUNS_CHAT_URL = "https://devde.muns.io/chat/chat-muns";
 const MUNS_TOKEN =
-  "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI5ZWE5ZGMyYi0xZDBmLTQ2MzctOGE2Ny0wM2VhNzFmMGYyY2YiLCJlbWFpbCI6Im5hZGFtc2FsdWphQGdtYWlsLmNvbSIsIm9yZ0lkIjoiMSIsImF1dGhvcml0eSI6InVzZXIiLCJpYXQiOjE3NzY2NzkyMzgsImV4cCI6MTc3NzExMTIzOH0.DjD6IxGL5EJ4mWeXO8bj8vpBNx0RaipmzBqDDbfqEdg";
+  "<YOUR_MUNS_ACCESS_TOKEN>";
 
 const DEFAULT_QUERY = "hey this is a test chat tell me about ceo of google";
 
